@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Watches | The Flagship Chronograph</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-line-container">
+                <div id="loader-progress"></div>
+            </div>
+            <button id="enter-btn" style="opacity: 0;">ENTER EXPERIENCE</button>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bg-audio" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Audio Toggle Button -->
+    <button id="audio-toggle">
+        <span id="audio-icon">Sound On</span>
+    </button>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-left">
+            <span class="brand-name">ROYAL WATCHES</span>
+        </div>
+        <div class="nav-center">
+            <a href="#">Collection</a>
+            <a href="#">Movement</a>
+            <a href="#">Craftsmanship</a>
+            <a href="#">Specifications</a>
+        </div>
+        <div class="nav-right">
+            <a href="#" class="cta-link">Discover the Timepiece</a>
+        </div>
+    </nav>
+
+    <!-- Scroll Stage -->
+    <main id="scroll-container">
+        
+        <!-- Pinned Canvas -->
+        <div class="canvas-container">
+            <canvas id="hero-lightpass"></canvas>
+            
+            <!-- Storytelling Overlay Container -->
+            <div id="story-overlay">
+                
+                <section class="story-beat" id="beat-1">
+                    <h1 class="serif-title">TIME, REVEALED.</h1>
+                    <p>Where mechanical precision becomes an object of desire.</p>
+                </section>
+                
+                <section class="story-beat" id="beat-2">
+                    <h2 class="serif-title">THE ART WITHIN.</h2>
+                    <p>Every component engineered with purpose.</p>
+                </section>
+                
+                <section class="story-beat" id="beat-3">
+                    <h2 class="serif-title">PRECISION IN MOTION.</h2>
+                    <p>A mechanical world built beneath the surface &mdash; gears, jewels, twin balance energy, a tourbillon heart.</p>
+                </section>
+                
+                <section class="story-beat" id="beat-4">
+                    <h2 class="serif-title">NOTHING IS INCIDENTAL.</h2>
+                    <p>Every component has a role. Every detail has a reason.</p>
+                </section>
+                
+                <section class="story-beat" id="beat-5">
+                    <h2 class="serif-title">TIME, PERFECTED.</h2>
+                    <p>Crafted beyond the ordinary.</p>
+                    <div class="cta-group">
+                        <a href="#" class="btn-primary">Discover the Timepiece</a>
+                        <a href="#" class="btn-secondary">Explore the Movement</a>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+        
+        <!-- Spacer to allow scrolling -->
+        <div class="scroll-spacer"></div>
+
+    </main>
+
+    <!-- Video Player UI -->
+    <div id="video-controls">
+        <div class="control-left">
+            <div class="sequence-label">SEQUENCE STAGE</div>
+            <div class="sequence-title" id="stage-title">Hero Pose</div>
+        </div>
+        <div class="control-center">
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="stage-progress"></div>
+                <div class="progress-bar-thumb" id="stage-thumb"></div>
+            </div>
+        </div>
+        <div class="control-right">
+            <span id="frame-counter">1 / 212</span>
+        </div>
+    </div>
+
+    <!-- After Canvas Content -->
+    <section class="brand-statement">
+        <h2 class="serif-title">An icon of uncompromising horology.</h2>
+    </section>
+
+    <section class="specs-grid">
+        <div class="spec-item">
+            <span class="spec-label">Case</span>
+            <span class="spec-value">Two-Tone Rose Gold & Stainless Steel, 42mm</span>
+        </div>
+        <div class="spec-item">
+            <span class="spec-label">Movement</span>
+            <span class="spec-value">Calibre RW-901, Open-Heart Tourbillon</span>
+        </div>
+        <div class="spec-item">
+            <span class="spec-label">Complications</span>
+            <span class="spec-value">Moonphase, Day-Date, Flyback Chronograph</span>
+        </div>
+        <div class="spec-item">
+            <span class="spec-label">Bracelet</span>
+            <span class="spec-value">Polished Two-Tone Steel with Folding Clasp</span>
+        </div>
+        <div class="spec-item">
+            <span class="spec-label">Water Resistance</span>
+            <span class="spec-value">100 meters (10 ATM)</span>
+        </div>
+        <div class="spec-item">
+            <span class="spec-label">Edition</span>
+            <span class="spec-value">Flagship Series, Numbered Edition</span>
+        </div>
+    </section>
+
+    <!-- Watch Collections Section -->
+    <section class="collection-section" id="collection">
+        <div class="collection-header">
+            <h2 class="serif-title">Discover the Collection</h2>
+            <p>Masterpieces of horological engineering.</p>
+        </div>
+        <div class="collection-grid">
+            <div class="collection-card">
+                <div class="card-bg" style="background-image: url('frames/frames2/frame_0001.jpg');"></div>
+                <div class="card-content">
+                    <h3 class="serif-title">The Flagship</h3>
+                    <p>Rose Gold & Steel</p>
+                    <a href="#" class="btn-secondary">Explore</a>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-bg" style="background-image: url('frames/frames2/frame_0050.jpg');"></div>
+                <div class="card-content">
+                    <h3 class="serif-title">The Tourbillon</h3>
+                    <p>Obsidian Black Edition</p>
+                    <a href="#" class="btn-secondary">Explore</a>
+                </div>
+            </div>
+            <div class="collection-card">
+                <div class="card-bg" style="background-image: url('frames/frames2/frame_0180.jpg');"></div>
+                <div class="card-content">
+                    <h3 class="serif-title">The Masterpiece</h3>
+                    <p>Skeletonized Platinum</p>
+                    <a href="#" class="btn-secondary">Explore</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="final-hero">
+        <div class="final-hero-content">
+            <h1 class="serif-title">TIME, REVEALED.</h1>
+            <div class="cta-group">
+                <a href="#" class="btn-primary">Discover the Timepiece</a>
+                <a href="#" class="btn-secondary">Explore the Movement</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

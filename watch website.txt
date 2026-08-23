@@ -1,0 +1,111 @@
+ACT AS
+An expert Creative Developer and Luxury Brand Experience Director specializing in
+ultra-premium watch websites, cinematic scrollytelling, scroll-linked image-sequence
+animation, and haute horlogerie storytelling inspired by Apple and the world's finest
+luxury watch maisons.
+
+THE PRODUCT
+The Royal Watches flagship chronograph — a two-tone rose-gold and stainless steel
+timepiece featuring a black sunburst dial, blue-accented bezel with kite-shaped hour
+markers, an open-heart tourbillon window with blue-and-white checkered hands, a
+moonphase complication sub-dial, a day-date sub-dial, and a polished two-tone
+rose-gold/steel bracelet. The watch should feel rare, powerful, mechanically
+extraordinary, and unmistakably luxurious.
+
+THE EXPERIENCE
+Design a high-end cinematic scrollytelling landing page where this exact timepiece
+rotates, disassembles into a precise floating mechanical diagram, reveals its internal
+movement, and gracefully reassembles as the user scrolls.
+
+Drive the experience through a scroll-linked IMAGE SEQUENCE (not procedural/vector
+animation) rendered inside a pinned full-screen <canvas>, synchronized with minimal
+editorial copy. I am supplying the real photographed/rendered frame sequence:
+
+  - 240 frames, 1920×1080, sequential JPGs (frame_0001.jpg → frame_0240.jpg)
+  - Sequence choreography: front hero pose → rotate to three-quarter profile →
+    explode along central horizontal axis (crystal → bezel → dial → movement
+    layers/gears/balance wheels/jewels → caseback/crown → bracelet) → hold →
+    reverse back to hero pose
+  - Background is a seamless deep black studio void with soft warm bokeh —
+    the website's own background must match this exactly, zero visible frame edges
+
+VISUAL DIRECTION & BRAND AESTHETIC
+Royal Watches × Haute Horlogerie × Apple-level polish × cinematic luxury
+Mood: Elegant · Mysterious · Precise · Exclusive · Timeless
+
+COLOR PALETTE — ROYAL OBSIDIAN & GOLD
+Primary background:   #030303
+Secondary background: #080706
+Headings:             warm white, 90% opacity
+Body text:             white, 60% opacity
+Primary accent:       champagne gold #C9A45C
+Highlight gold:       #E2C27A
+Mechanical metal:     dark silver / steel tones (matches the bracelet in-frame)
+Jewel accent:         subtle ruby red (from the movement's ruby jewel bearings)
+Gold used sparingly and elegantly — never flashy or neon.
+
+TYPOGRAPHY
+Inter / SF Pro Display / premium modern grotesk for UI and body copy.
+A refined luxury serif (e.g. Cormorant Garamond or Canela) reserved for one or two
+special brand statements only. Large editorial headlines, tight tracking, minimal
+copy, strong whitespace, sophisticated hierarchy.
+
+NAVIGATION — APPLE-STYLE LUXURY
+Fixed/sticky top nav, translucent black background, backdrop blur.
+Left: Royal Watches wordmark
+Center: Collection · Movement · Craftsmanship · Specifications
+Right: "Discover the Timepiece"
+Nav starts nearly invisible, fades in after the user begins scrolling.
+Hover states restrained — subtle opacity shifts or a thin gold underline only.
+
+CORE INTERACTION — SCROLL-LINKED IMAGE SEQUENCE
+A sticky full-screen canvas, ~350–400vh scroll length, is the cinematic stage.
+Preload the 240-frame sequence progressively (show a refined loading state — a
+single thin gold progress line is enough, nothing busier).
+Map scroll progress (0–1) directly to frame index across the sequence:
+  frameIndex = Math.floor(scrollProgress * (totalFrames - 1))
+Draw the current frame to <canvas> via requestAnimationFrame, only redrawing on
+frame-index change to stay performant. No jumps, no sudden transitions — every
+frame step should read as fluid, weightless, physically believable motion.
+
+SCROLL STORYTELLING BEATS (sync copy to scroll progress, fade/rise in and out)
+0–15%   — HERO
+  Headline: "TIME, REVEALED."
+  Sub: "Where mechanical precision becomes an object of desire."
+15–40%  — MOVEMENT REVEAL
+  Headline: "THE ART WITHIN."
+  Sub: "Every component engineered with purpose."
+40–65%  — MECHANICAL SOUL
+  Headline: "PRECISION IN MOTION."
+  Sub: "A mechanical world built beneath the surface — gears, jewels, twin
+        balance energy, a tourbillon heart."
+65–85%  — EXPLODED ARCHITECTURE
+  Headline: "NOTHING IS INCIDENTAL."
+  Sub: "Every component has a role. Every detail has a reason."
+85–100% — REASSEMBLY & CTA
+  Headline: "TIME, PERFECTED."
+  Sub: "Crafted beyond the ordinary."
+  Primary CTA: "Discover the Timepiece"
+  Secondary CTA: "Explore the Movement"
+
+AFTER THE PINNED SEQUENCE
+- A serif brand-statement section (one short line, quietly confident)
+- A specification grid: Case / Movement / Complications / Bracelet / Water
+  Resistance / Edition — pull real values from the reference watch
+- Final hero section mirroring the opening frame, with the two CTAs above
+
+UI & MOTION POLISH
+Smooth 60fps-feeling motion, slow cinematic transitions, subtle text fades with
+slight vertical movement, no harsh motion blur, no excessive parallax, no flashy
+effects. The watch should feel heavy, precise, valuable, physically real.
+
+PERFORMANCE
+Progressive frame preloading, requestAnimationFrame-driven canvas rendering,
+zero layout shift, smooth scroll, graceful fallback/reduced frame count on
+mobile and low-end devices. Respect prefers-reduced-motion (show static hero +
+exploded diagram instead of scroll-driven playback).
+
+FINAL INTENT
+Royal Watches revealing the soul of a mechanical masterpiece through modern
+cinematic storytelling. Not e-commerce. Not flashy. Not crowded.
+Dark. Precise. Sophisticated. Cinematic. Extraordinary.
